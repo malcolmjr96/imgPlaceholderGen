@@ -1,0 +1,20 @@
+{
+  "name": "imgplaceholdergen",
+  "version": "1.0.0",
+  "description": "Generates placeholder images for web design/development using specified parameters.",
+  "keywords": [
+    "generate",
+    "open",
+    "design"
+  ],
+  "license": "ISC",
+  "author": "Malcolm Melbourne",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm start test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

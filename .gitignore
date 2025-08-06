@@ -1,0 +1,27 @@
+# Node Modules
+node_modules/
+
+# Environmental Variables
+.env
+
+# OS and system files
+.DS_Store
+Thumbs.db
+
+# NPM debug log files // never seen these yet...
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cache - Not sure about this
+.cache/
+coverage/
+
+# VS Code
+.vscode/
+
+# other // build artifacts, uploads, tests
+dist/
+build/
+uploads/
+test-output/

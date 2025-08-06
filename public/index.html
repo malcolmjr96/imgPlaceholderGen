@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Image Placeholder Generator</title>
+        <link rel="stylesheet" href="assets/css/base.css" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/queries.css" />
+    </head>
+
+    <body>
+        <header></header>
+        <main>
+            <div class="prefabs">
+                <section class="prefabs-container">
+                    <fieldset>
+                        <legend><h3>Prefabs</h3></legend>
+                        <span>Prefabs are commonly used sizes with dark text and light grey backgrounds.</span>
+                        <div class="prefabs-content-container" id="prefab">
+                            <div class="prefab1">
+                                <button id="icon16x16">Icon: 16x16</button>
+                            </div>
+                            <div class="prefab1">
+                                <button id="square500x500">Sqaure: 500x500</button>
+                            </div>
+                            <div class="prefab1">
+                                <button id="rect200x100">Rectangle: 200x100</button>
+                            </div>
+                        </div>
+                    </fieldset>
+                </section>
+            </div>
+            <div class="form-box">
+                <section class="form-wrapper">
+                    <form class="form-container">
+                        <fieldset>
+                            <legend><h3>Dimensions</h3></legend>
+                            <span>Min size: 10px Max Size: 4000px</span>
+                            <div class="form-group">
+                                <label for="width">Width</label>
+                                <input id="width" type="number" name="width" min="10" max="4000" textlength="5" required value="500" />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="height">Height (Optional)</label>
+                                <input id="height" type="number" name="height" min="10" max="4000" textlength="5" value="400" />
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend><h3>Font & Text</h3></legend>
+                            <div class="form-group">
+                                <label>Enter Text (Optional):</label>
+                                <textarea id="userText"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Text Font:</label>
+                                <select id="textFont">
+                                    <option value="fontA">Font A</option>
+                                    <option value="fontB">Font B</option>
+                                    <option value="fontC">Font C</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="font-color-picker">Text Color:</label>
+                                <input id="font-color-picker" type="color" />
+                                HEX: # <input id="font-color-hex" type="text" maxlength="6" /> Word Colour:
+                                <select class="wordColorSelect" id="colorSelectText"></select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="background-color-picker">Background Color:</label>
+                                <input id="background-color-picker" type="color" />
+                                HEX: # <input id="background-color-hex" type="text" maxlength="6" /> Word Colour:
+                                <select class="wordColorSelect" id="colorSelectBg"></select>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend><h3>Image Options</h3></legend>
+                            <div class="form-group">
+                                <label>Image Format</label>
+                                <select id="imgFormat">
+                                    <option value="PNG">PNG</option>
+                                    <option value="SVG">SVG</option>
+                                    <option value="JPEG">JPEG</option>
+                                    <option value="GIF">GIF</option>
+                                    <option value="WebP">WebP</option>
+                                    <option value="AVIF">AVIF</option>
+                                </select>
+
+                                <fieldset>
+                                    <legend><h4>Retina Options:</h4></legend>
+                                    <label>Yes</label><input id="retinaYes" type="radio" name="retinaBool" /> <label>No</label><input id="retinaNo" type="radio" name="retinaBool" />
+                                    <div class="form-note">
+                                        <span>Note: Not compatible with SVG image formats.</span>
+                                    </div>
+                                </fieldset>
+                            </div>
+                        </fieldset>
+                    </form>
+                    <div class="form-controls">
+                        <fieldset>
+                            <button id="genBtn">Generate</button>
+
+                            <input id="downloadBtn" type="button" value="Download" />
+
+                            <input type="reset" />
+                            <a href="https://google.com" class="button">Go to Google</a>
+                        </fieldset>
+                    </div>
+                </section>
+            </div>
+
+            <div class="results-box">
+                <section class="results-wrapper">
+                    <div class="results-container">
+                        <fieldset>
+                            <legend>
+                                <h2>Rendered Results:</h2>
+                            </legend>
+                            <canvas id="canvas" width="0" height="0"></canvas>
+                            <p>Nothing to display.</p>
+                        </fieldset>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer></footer>
+
+        <script type="module" src="./scripts/canvas.js"></script>
+        <script src="./scripts/colorPop.js" defer></script>
+        <script type="module" src="./scripts/script.js"></script>
+    </body>
+</html>

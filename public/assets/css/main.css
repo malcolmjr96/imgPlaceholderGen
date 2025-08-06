@@ -1,0 +1,8 @@
+#canvas {
+    display: block;
+}
+
+.prefabs-content-container {
+    display: flex;
+    flex-direction: row;
+}
